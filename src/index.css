@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* HRMS Design System - Professional Enterprise Theme */
+
+@layer base {
+  :root {
+    /* Core Brand Colors - Custom Theme */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 15%;
+
+    /* Primary Brand - Orange Red */
+    --primary: 12 86% 54%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 12 86% 49%;
+    --primary-light: 12 86% 96%;
+
+    /* Secondary - Blue */
+    --secondary: 192 95% 41%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted - Light backgrounds */
+    --muted: 0 0% 98%;
+    --muted-foreground: 0 0% 45%;
+
+    /* Accent - Blue variant */
+    --accent: 192 95% 41%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 192 95% 96%;
+
+    /* Status Colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 71% 96%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 96%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 84% 96%;
+
+    /* Info - Blue variant */
+    --info: 192 95% 41%;
+    --info-foreground: 0 0% 100%;
+    --info-light: 192 95% 96%;
+
+    /* UI Elements */
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 12 86% 54%;
+
+    /* Layout Spacing */
+    --radius: 0.75rem;
+    --sidebar-width: 280px;
+    --sidebar-collapsed-width: 72px;
+    --topbar-height: 64px;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(12 86% 54%) 0%, hsl(12 86% 60%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 71% 45%) 0%, hsl(142 71% 55%) 100%);
+    --gradient-subtle: linear-gradient(135deg, hsl(0 0% 98%) 0%, hsl(0 0% 100%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -2px hsl(0 0% 0% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -4px hsl(0 0% 0% / 0.1);
+    --shadow-card: 0 1px 3px 0 hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s ease-out;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Theme for HRMS */
+    --background: 0 0% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 12 86% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 12 86% 55%;
+    --primary-light: 12 86% 15%;
+
+    --secondary: 192 95% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 192 95% 50%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 192 95% 15%;
+
+    --success: 142 71% 55%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 71% 15%;
+
+    --warning: 38 92% 60%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 15%;
+
+    --destructive: 0 84% 70%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 84% 15%;
+
+    --info: 192 95% 50%;
+    --info-foreground: 0 0% 100%;
+    --info-light: 192 95% 15%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 12 86% 60%;
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 12 86% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 12 86% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Professional scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground;
+  }
+}
+
+@layer components {
+  /* HRMS Component Utilities */
+  .hrms-card {
+    @apply bg-card border border-border rounded-lg shadow-sm p-6 transition-all duration-200 hover:shadow-md;
+  }
+
+  .hrms-sidebar-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-md text-sm font-medium transition-all duration-200;
+  }
+
+  .hrms-sidebar-item-active {
+    @apply bg-primary text-primary-foreground shadow-sm;
+  }
+
+  .hrms-sidebar-item-inactive {
+    @apply text-muted-foreground hover:text-foreground hover:bg-muted;
+  }
+
+  .hrms-kpi-card {
+    @apply bg-gradient-to-br from-card to-muted border border-border rounded-xl p-6 shadow-sm transition-all duration-200 hover:shadow-md;
+  }
+
+  .hrms-data-row {
+    @apply border-b border-border last:border-b-0 hover:bg-muted/50 transition-colors duration-150;
+  }
+
+  .hrms-badge-success {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-accent-light text-accent border border-accent/20;
+  }
+
+  .hrms-badge-warning {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-warning-light text-warning border border-warning/20;
+  }
+
+  .hrms-badge-error {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-destructive-light text-destructive border border-destructive/20;
+  }
+
+  .hrms-badge-info {
+    @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-info-light text-info border border-info/20;
+  }
+
+  .hrms-btn-primary {
+    @apply bg-primary text-primary-foreground px-4 py-2 rounded-md font-medium shadow-sm hover:bg-primary-hover transition-all duration-200 focus:ring-2 focus:ring-ring focus:ring-offset-2;
+  }
+
+  .hrms-btn-secondary {
+    @apply bg-secondary text-secondary-foreground px-4 py-2 rounded-md font-medium border border-border hover:bg-muted transition-all duration-200 focus:ring-2 focus:ring-ring focus:ring-offset-2;
+  }
+}
